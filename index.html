@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <title>ADE TECH</title>
+    <link rel="stylesheet" href="./estilos.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="header">
+        <h1>ADE TECH</h1>
+        <div class="status">
+          <span id="progress" hidden>0/0</span>
+          <span id="timer" aria-live="polite" hidden>00:00</span>
+        </div>
+      </header>
+
+      <section id="selectScreen" class="card" aria-live="polite">
+        <h2>Elige materia</h2>
+        <div id="materiasList" class="materias"></div>
+
+        <div class="config">
+          <label>
+            Nº de preguntas
+            <input
+              type="number"
+              id="numPregInput"
+              min="1"
+              inputmode="numeric"
+              value="10"
+            />
+          </label>
+          <label class="chk">
+            <input type="checkbox" id="modoExamen" /> Modo examen (sin volver
+            atrás)
+          </label>
+        </div>
+        <button id="startBtn" disabled>Empezar</button>
+      </section>
+
+      <section id="quizScreen" class="card" aria-live="polite" hidden>
+        <div id="screen"><div id="loading">Cargando…</div></div>
+      </section>
+
+      <footer class="controls">
+        <button id="prevBtn" disabled>Anterior</button>
+        <button id="nextBtn" disabled>Siguiente</button>
+        <button id="submitBtn" disabled>Finalizar</button>
+        <button id="resetBtn">Reiniciar</button>
+      </footer>
+    </main>
+
+    <script src="./script.js" type="module"></script>
+  </body>
+</html>

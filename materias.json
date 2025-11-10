@@ -1,0 +1,50 @@
+[
+  {
+    "id": "historia-economica-pensamiento-social",
+    "nombre": "Historia Económica y del Pensamiento Social",
+    "descripcion": "Evolución económica y principales corrientes de pensamiento.",
+    "archivo": "data/historia-economica-pensamiento-social.json"
+  },
+  {
+    "id": "fundamentos-gestion-empresarial",
+    "nombre": "Fundamentos de Gestión Empresarial",
+    "descripcion": "Funciones de la empresa, toma de decisiones y organización.",
+    "archivo": "data/fundamentos-gestion-empresarial.json"
+  },
+  {
+    "id": "rrhh-deo",
+    "nombre": "Recursos Humanos y Dirección de Equipos y Organizaciones",
+    "descripcion": "Selección, formación, evaluación y clima laboral.Liderazgo, motivación, comunicación y dinámica de equipos.",
+    "archivo": "data/rrhh-deo.json"
+  },
+  {
+    "id": "micro-macroeconomia",
+    "nombre": "Micro/Macroeconomía",
+    "descripcion": "Oferta y demanda, mercados, PIB, inflación y política económica.",
+    "archivo": "data/micro-macroeconomia.json"
+  },
+  {
+    "id": "contabilidad-i-financiera",
+    "nombre": "Contabilidad I (Financiera)",
+    "descripcion": "Patrimonio, registros contables y estados financieros.",
+    "archivo": "data/contabilidad-i-financiera.json"
+  },
+  {
+    "id": "contabilidad-ii-gestion",
+    "nombre": "Contabilidad II (De Gestión)",
+    "descripcion": "Costes, presupuestos y control de gestión.",
+    "archivo": "data/contabilidad-ii-gestion.json"
+  },
+  {
+    "id": "derecho",
+    "nombre": "Derecho Empresa Laboral y Fiscal Internacional",
+    "descripcion": "Relaciones laborales y fiscalidad con perspectiva global.",
+    "archivo": "data/derecho.json"
+  },
+  {
+    "id": "matematicas-gestion-i-ii",
+    "nombre": "Matemáticas de Gestión I-II",
+    "descripcion": "Cálculo aplicado, interés compuesto y optimización básica.",
+    "archivo": "data/matematicas-gestion-i-ii.json"
+  }
+]

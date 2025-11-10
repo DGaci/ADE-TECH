@@ -1,0 +1,2397 @@
+[
+  {
+    "pregunta": "1. ¿Qué es una organización?",
+    "opciones": [
+      "Es un conjunto de personas cuyas acciones se coordinan para conseguir un resultado común, aunque su interés pueda deberse a motivos distintos.",
+      "Son un conjunto de competencias personales necesarias para desarrollar las capacidades técnicas.",
+      "Recogen los aspectos relacionados en la capacidad técnica que demuestra un directivo.",
+      "Son un conjunto de competencias personales necesarias para desarrollar las capacidades individuales."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "2. Los elementos esenciales de una organización son:",
+    "opciones": [
+      "La comunicación profesional.",
+      "Acciones Humanas, Necesidades Humanas y una fórmula o modo de coordinar las acciones para satisfacer las necesidades.",
+      "Llegar a un propósito común.",
+      "Coordinar las actividades de forma conjunta."
+    ],
+    "correcta": 1
+  },
+  {
+    "pregunta": "3. ¿Qué es la organización real?",
+    "opciones": [
+      "Es una fórmula.",
+      "Es la que existe cuando un conjunto concreto de personas aplica una organización formal.",
+      "Intenta satisfacer las necesidades de las personas.",
+      "Es una forma de comunicación interpersonal."
+    ],
+    "correcta": 1
+  },
+  {
+    "pregunta": "4. La organización real consta de...",
+    "opciones": [
+      "De un objetivo común entre todos los miembros de la organización.",
+      "De un sistema espontáneo.",
+      "La organización formal y la organización informal.",
+      "De diferentes puntos de vista lo que llevan a formar una organización real."
+    ],
+    "correcta": 3
+  },
+  {
+    "pregunta": "5. La organización formal se compone de:",
+    "opciones": [
+      "Un sistema comercial.",
+      "Un sistema financiero.",
+      "Un acuerdo común",
+      "Un sistema productivo-distributivo y un sistema de incentivos."
+    ],
+    "correcta": 3
+  },
+  {
+    "pregunta": "6. Las funciones o tareas esenciales de los directivos de una organización son:",
+    "opciones": [
+      "Definición operacional del propósito, estructuración del propósito y puesta en práctica del propósito.",
+      "Dirigir y mandar.",
+      "Comunicar.",
+      "Motivar."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "7. Los procesos vitales de la organización:",
+    "opciones": [
+      "Formulación.",
+      "Comunicación.",
+      "Motivación.",
+      "Todas las respuestas son correctas."
+    ],
+    "correcta": 3
+  },
+  {
+    "pregunta": "8. Las teorías o modelos para explicar las organizaciones son:",
+    "opciones": [
+      "Modelo mecánico.",
+      "Modelo orgánico.",
+      "Modelo antropológico.",
+      "Todas las respuestas son correctas."
+    ],
+    "correcta": 3
+  },
+  {
+    "pregunta": "9. ¿Qué son los modelos mecánicos o de sistema técnico?",
+    "opciones": [
+      "Los modelos mecánicos son teorías que influyen en la maquinaria de la organización.",
+      "En un sistema técnico la organización se contempla como una simple coordinación de acciones humanas con el fin de producir y distribuir una serie de objetos y/o servicios.",
+      "Sólo contempla el sistema productivo – distributivo.",
+      "El sistema técnico apoya la logística de la organización."
+    ],
+    "correcta": 1
+  },
+  {
+    "pregunta": "10. ¿Qué son los modelos orgánicos?",
+    "opciones": [
+      "Es un modelo relacionado con el medioambiente.",
+      "Explica las motivaciones que actualmente sienten las personas que forman la organización.",
+      "Su principal objetivo es reciclar y tomar conciencia del medioambiente.",
+      "Ninguna respuesta es correcta."
+    ],
+    "correcta": 1
+  },
+  {
+    "pregunta": "11. Cuando se analiza la empresa dejando de lado las razones por las que una persona decide cooperar con ella cuando podría no hacerlo. ¿Qué tratan de resolver este tipo de teorías?",
+    "opciones": [
+      "La relación, salario y trabajo.",
+      "Cómo conseguir que cada persona sepa lo que se espera de ella y sea capaz de hacerlo.",
+      "Cómo lograr que los trabajadores se identifiquen con la empresa.",
+      "Todas las anteriores son correctas."
+    ],
+    "correcta": 1
+  },
+  {
+    "pregunta": "12. ¿Cuál es el objetivo del análisis de las causas por las que las personas cooperan con una empresa?",
+    "opciones": [
+      "Comunicar las acciones individuales para el logro de la acción conjunta.",
+      "Planificar la acción por separado.",
+      "Tener en cuenta el individualismo de los trabajadores como algo determinante.",
+      "Motivar el desempeño de las tareas del líder de cada grupo."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "13. ¿Qué aspectos pueden motivar al trabajador?",
+    "opciones": [
+      "El único aspecto que puede motivar al trabajador es el que hace referencia al sueldo.",
+      "Reconocimiento de los éxitos de trabajador.",
+      "Ser el mejor del sector.",
+      "La competencia entre trabajadores, ya que genera un alto grado de autosuperación."
+    ],
+    "correcta": 1
+  },
+  {
+    "pregunta": "14. Según las teorías de Maslow, cuando hablamos necesidades podemos distinguir diferentes tipos. Señale un tipo:",
+    "opciones": [
+      "Filosóficos.",
+      "Culturales.",
+      "Autodeterminación.",
+      "Sociales."
+    ],
+    "correcta": 3
+  },
+  {
+    "pregunta": "15. Defina “categorización abierta”:",
+    "opciones": [
+      "Maslow dice que este modelo es muy importante para el buen funcionamiento de las empresas.",
+      "Explica la aparición de la motivación de las personas.",
+      "Es una teoría que está conectada con una concepción del ser humano.",
+      "El propio Maslow reconoce las limitaciones de este modelo ya que no se explica bien la aparición de la motivación de las personas."
+    ],
+    "correcta": 3
+  },
+  {
+    "pregunta": "16. ¿Qué es la teoría X y Teoría Y (McGregor)?",
+    "opciones": [
+      "Corresponde con los niveles de Maslow: autoestima, autorrealización.",
+      "Se trata de la teoría de la Dirección de los seres humanos.",
+      "Se trata de una teoría en el campo de la empresa donde se distinguen dos tipos de factores: Factores de higiene y motivadores.",
+      "Satisfacen necesidades de jerarquía superior."
+    ],
+    "correcta": 1
+  },
+  {
+    "pregunta": "17. Defina motivos transcendentes...",
+    "opciones": [
+      "Aspectos de la realidad que determinan el logro de satisfacciones a consecuencia de la interacción.",
+      "Aspectos de la realidad que determinan el logro de aprendizajes del propio decisor.",
+      "Aspectos de la realidad que determinan el logro de aprendizaje de las otras personas con las que interacciona, podemos encontrar ejemplos como: amor, solidaridad, compasión.",
+      "Ninguna de las anteriores es correcta."
+    ],
+    "correcta": 2
+  },
+  {
+    "pregunta": "18. La motivación...",
+    "opciones": [
+      "Es la calidad motivacional de una persona según la sensibilidad para cada uno de los motivos.",
+      "No se puede confundir los motivos con motivación y con la formación el impulso motivacional del decisor. Los motivos son la causa.",
+      "Se trata del valor real de una acción, según el valor de cada uno de los resultados; pero, no de uno sólo de ellos.",
+      "Todas las anteriores son correctas."
+    ],
+    "correcta": 1
+  },
+  {
+    "pregunta": "19. La empresa tiene interés a motivar a sus trabajadores...",
+    "opciones": [
+      "Para aumentar la productividad.",
+      "Satisfacción por motivos extrínsecos, intrínsecos y por motivos trascendentes.",
+      "Satisfacer a los trabajadores a nivel personal.",
+      "Estos intereses son siempre motivos trascendentales."
+    ],
+    "correcta": 1
+  },
+  {
+    "pregunta": "20. El equipo...",
+    "opciones": [
+      "No es importante en una empresa.",
+      "Es importante, pero dependerá siempre del logro individual.",
+      "Es muy importante en una empresa tener en cuenta los factores externos como internos que pueden influir en el funcionamiento del equipo de trabajo.",
+      "Depende siempre de su líder, en China por ejemplo priorizan el logro individual al colectivo, ya que lo más importante en un equipo, es tener un líder que marque el camino."
+    ],
+    "correcta": 2
+  },
+  {
+    "pregunta": "21. ¿Qué se les plantea a las empresas de forma genérica?",
+    "opciones": [
+      "Qué bienes producir.",
+      "Cómo producirlos.",
+      "Para quién producirlos.",
+      "Las respuestas a, b, y c son correctas."
+    ],
+    "correcta": 3
+  },
+  {
+    "pregunta": "22. ¿Qué entiendes por corriente real?",
+    "opciones": [
+      "Productos y factores.",
+      "Inputs.",
+      "Outputs.",
+      "Importe de los productos y retribución de los factores."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "23. La empresa es...",
+    "opciones": [
+      "El conjunto de condiciones sociales y culturales.",
+      "Un medio exterior.",
+      "Un sistema abierto ya que interactúa con su entorno.",
+      "Ninguna de las anteriores."
+    ],
+    "correcta": 2
+  },
+  {
+    "pregunta": "24. ¿Qué aspectos del entorno afectan a las empresas?",
+    "opciones": [
+      "La internacionalización.",
+      "La disminución de la competencia internacional.",
+      "La internacionalización no afecta a las PYMES.",
+      "El entorno es cada vez mas simple, por este motivo los aspectos del entorno afectan muy poco a las empresas."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "25. ¿Qué es el entorno genérico o general?",
+    "opciones": [
+      "Está formado por todos aquellos elementos que afectan a todas las empresas situadas en un mismo espacio geográfico y existente en un mismo período de tiempo.",
+      "Está constituido por aquellos elementos o factores que afectan de una forma específica a una o varias empresas",
+      "Es el constituido por la rama de actividad o sector al que pertenece y en el que compite la empresa.",
+      "Afecta a todas las empresas por este motivo se dice entorno genérico o general."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "26. ¿Cuál de los siguientes elementos es Político?",
+    "opciones": [
+      "Carácter rural o urbano de la población",
+      "Grado de alfabetización",
+      "Proporción de personas con alto nivel de especialización profesional",
+      "Pluralidad y funcionamiento de partidos"
+    ],
+    "correcta": 3
+  },
+  {
+    "pregunta": "27. ¿Cuál de los siguientes elementos económicos no es de carácter permanente?",
+    "opciones": [
+      "Tipo de sistema económico",
+      "Disponibilidad del factor trabajo",
+      "Nivel de salarios",
+      "Estado del comercio exterior"
+    ],
+    "correcta": 3
+  },
+  {
+    "pregunta": "28. Un modo de empezar a hacer explícita la misión es...",
+    "opciones": [
+      "Tiene una orientación externa y orientada al mercado y debería expresar cómo desea a la organización ser percibida por el resto del mundo",
+      "El de contestar a preguntas como las siguientes: ¿Para qué existe nuestra institución? ¿En qué negocio estamos?",
+      "Es una propuesta concisa que define los objetivos a medio y largo plazo de la organización",
+      "La misión es importante solo en el inicio de una empresa."
+    ],
+    "correcta": 1
+  },
+  {
+    "pregunta": "29. ¿Cuál de las siguientes afirmaciones es falsa?",
+    "opciones": [
+      "La definición de la misión ha de quedar escrita",
+      "La misión habrá de ser motivante",
+      "La definición ha de ser válida para periodos largos de tiempo",
+      "Una definición estrecha podría ampliar la organización de las actividades futuras de la institución."
+    ],
+    "correcta": 3
+  },
+  {
+    "pregunta": "30. La misión del negocio es el punto de partida de la formulación de la estrategia. ¿En qué se debe centrar?",
+    "opciones": [
+      "Detectar los cambios que deben emprenderse en el alcance y las competencias esenciales del negocio;",
+      "Identificar los desafíos resultantes que surgen de dichos cambios",
+      "Alcanzar el consenso que debe crearse en cuanto a la orientación del negocio",
+      "Todas las anteriores son correctas."
+    ],
+    "correcta": 3
+  },
+  {
+    "pregunta": "31. Una empresa obtiene la ventaja competitiva, desempeñando estas actividades estratégicamente:",
+    "opciones": [
+      "El diseño del envase.",
+      "Las compras.",
+      "Las numerosas actividades de soporte necesarias para lograr el funcionamiento adecuado de la empresa.",
+      "Todas las anteriores son correctas."
+    ],
+    "correcta": 2
+  },
+  {
+    "pregunta": "32. ¿Qué componentes forma parte de la cadena de valores?",
+    "opciones": [
+      "Infraestructura de la empresa.",
+      "Recursos Humanos y compras.",
+      "Investigación y Desarrollo.",
+      "Todas las anteriores son correctas."
+    ],
+    "correcta": 3
+  },
+  {
+    "pregunta": "33. Las actividades de valor son:",
+    "opciones": [
+      "Los elementos específicos sobre los que desarrolla la ventaja competitiva.",
+      "El precio final del producto, dependiendo del margen de beneficio de cada empresa.",
+      "Todos los elementos relacionados con la ventaja sobre el coste unitario.",
+      "Muy poco importantes para una empresa."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "34. La categoría genérica de actividad primaria de operaciones es:",
+    "opciones": [
+      "Recepción, almacenamiento, manejo de materiales, depósito, control de inventario, programación de vehículos y devolución a proveedores.",
+      "Transformación de insumos en productos finales.",
+      "Distribución del producto terminado.",
+      "Mantener o mejorar el valor del producto después de la venta."
+    ],
+    "correcta": 1
+  },
+  {
+    "pregunta": "35. Las actividades de apoyo pueden dividirse en cuatro categorías genéricas, ¿cuál de las siguientes frases tiene relación con la gestión de recursos humanos?",
+    "opciones": [
+      "Saber hacer, procedimientos, e insumos tecnológicos necesarios en toda actividad de la cadena de valor",
+      "La compra de materias primas, suministros y otros artículos de consumo y bienes.",
+      "Dirección General, planificación, finanzas, contabilidad, asuntos legales y gubernamentales, y gestión de la calidad.",
+      "Selección, promoción, evaluación, remuneración, desarrollo profesional, y las relaciones sindicato/empresa."
+    ],
+    "correcta": 3
+  },
+  {
+    "pregunta": "36. Marca la definición de tipo de actividades directas:",
+    "opciones": [
+      "Son actividades que aseguran la calidad de las otras actividades.",
+      "Estas actividades hacen posible el que se puedan desempeñar las actividades directas de forma continuada.",
+      "Son las actividades directamente implicadas en la creación del valor para el comprador.",
+      "Representan una parte importante y creciente de los costes."
+    ],
+    "correcta": 2
+  },
+  {
+    "pregunta": "37. Las interacciones dentro de la cadena de valor...",
+    "opciones": [
+      "Son cruciales para la ventaja competitiva.",
+      "Son sutiles.",
+      "Pasan desapercibidas.",
+      "Todas las anteriores son correctas."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "38. ¿En qué consiste seleccionar el alcance del segmento?",
+    "opciones": [
+      "Toda empresa debe decidir si quiere especializarse en un segmento, o competir en varios de ellos.",
+      "En poder identificar los factores críticos para el éxito en cada uno de ellos.",
+      "Consiste en aplicar el modelo de competencia de las Cinco Fuerzas de Porter."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "39. Define el modelo de las Cinco fuerzas:",
+    "opciones": [
+      "Considera que todas las empresas participantes en un mismo sector forman parte de un único grupo.",
+      "Sirve para conocer en profundidad las características estructurales que determinan la competencia en un sector.",
+      "Es un modelo dinámico, al tener las empresas un comportamiento homogéneo.",
+      "Es el modelo que hace denotar la diferencia entre las distintas empresas, ya que dichas empresas tienen la misma manera de competir."
+    ],
+    "correcta": 1
+  },
+  {
+    "pregunta": "40. ¿Cuáles son las dos dimensiones más utilizadas para la elaboración de un mapa estratégico?",
+    "opciones": [
+      "La amplitud de la línea de productos que ofrece la empresa y el grado de integración vertical.",
+      "Sus productos y la calidad.",
+      "La gama del producto y las Cinco fuerzas.",
+      "Las cinco fuerzas y los productos."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "41. En la competencia perfecta hay...",
+    "opciones": [
+      "Pocas empresas",
+      "Muchas empresas",
+      "No importa las empresas que hayan",
+      "Dos empresas"
+    ],
+    "correcta": 1
+  },
+  {
+    "pregunta": "42. En el monopolio...",
+    "opciones": [
+      "No hay barreras",
+      "Nos encontramos con barreras altas",
+      "Es una situación donde las barreras son muy significativas",
+      "Ninguna de las anteriores es correcta."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "43. ¿Qué hemos de hacer antes de decidir la posición competitiva de una empresa?",
+    "opciones": [
+      "Conocer y evaluar el sector en el que se debe operar",
+      "Tener mucha calidad en el producto que queremos comercializar.",
+      "Evaluar nuestros activos",
+      "Hemos de realizar un estudio previo para determinar lo que puede ocurrir en el corto plazo."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "44. Marca la respuesta que no pertenezca a las cinco fuerzas que conforman la estructura del sector económico.",
+    "opciones": [
+      "La intensidad de la rivalidad entre los competidores que operan en el sector",
+      "La amenaza de productos sustitutivos",
+      "No hay rivalidad entre los competidores cuando nos encontramos en esta situación.",
+      "El poder de negociación de los compradores"
+    ],
+    "correcta": 2
+  },
+  {
+    "pregunta": "45. ¿De que modo pueden tener poder los compradores?",
+    "opciones": [
+      "Depende del numero de compradores importantes y de la rentabilidad",
+      "Dependiendo de los costes totais do sector contribuído polos provedores.",
+      "Por la diferenciación",
+      "Todas las anteriores son correctas"
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "46. ¿Qué tipo de rivalidad puede existir entre los competidores?",
+    "opciones": [
+      "En una situación de oligopolio nunca hay rivalidad.",
+      "Si decrece el sector.",
+      "Costes de cambio del usuario.",
+      "La rivalidad que exista entre los distintos competidores será siempre consecuencia de una mala gestión empresarial, ya que las empresas tienden a monopolizar el mercado."
+    ],
+    "correcta": 2
+  },
+  {
+    "pregunta": "47. ¿Qué pasa cuando un sector es dinámico?",
+    "opciones": [
+      "Crece a un ritmo inferior a la media.",
+      "Suele presentar buenas oportunidades para el desarrollo de todos los participantes.",
+      "Tiende a estancarse.",
+      "Crece a un ritmo demasiado rápido, y la empresa no puede sustentar la situación."
+    ],
+    "correcta": 1
+  },
+  {
+    "pregunta": "48. En la diferenciación del producto...",
+    "opciones": [
+      "la marca no es importante.",
+      "no es necesario invertir mucho en publicidad.",
+      "En esta situación si queremos promocionar el producto es importante previamente realizar economías de escala.",
+      "Los nuevos entrantes deben gastar unas cantidades desproporcionadamente elevadas en publicidad y promoción."
+    ],
+    "correcta": 3
+  },
+  {
+    "pregunta": "49. ¿Qué factor contribuye al poder de negociación de los proveedores?",
+    "opciones": [
+      "Número de proveedores importantes.",
+      "Disponibilidad de sustitutos para los productos de los proveedores.",
+      "Diferenciación o costes de cambio de los productos de los proveedores.",
+      "Todas las respuestas anteriores son correctas."
+    ],
+    "correcta": 3
+  },
+  {
+    "pregunta": "50. Indique el poder de negociación que no sea de los compradores:",
+    "opciones": [
+      "Importancia del sector para los beneficios de los proveedores.",
+      "Amenaza de los compradores de integración hacia atrás.",
+      "Costes de cambio de los compradores.",
+      "Disponibilidad de sustitutos para los productos del sector."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "51. ¿De qué se ocupa el diseño organizativo?",
+    "opciones": [
+      "De la concepción y cambio de la estructura de una organización.",
+      "De distribuir los distintos puestos de trabajo.",
+      "De repartir las tareas.",
+      "Todas las anteriores son falsas."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "52. Mencione una de las etapas del proceso de dirección:",
+    "opciones": [
+      "Tener presente y contentos a todos los empleados.",
+      "La organización de la actividad de la empresa.",
+      "La etapa de maduración.",
+      "Planificar la estrategia, y tener presente en todo momento a nuestro máximo competidor, para poder así aprender de sus errores y dirigir en función de las etapas previstas."
+    ],
+    "correcta": 1
+  },
+  {
+    "pregunta": "53. ¿Cuáles son los principales objetivos de una organización?",
+    "opciones": [
+      "Establecer líneas de autoridad y responsabilidad.",
+      "Establecer procedimientos para alcanzar los objetivos de la organización.",
+      "Suministrar una estructura organizativa que permita definir las funciones de los puestos de trabajo, describirlos y determinar las relaciones entre ellos.",
+      "Todas las anteriores son correctas."
+    ],
+    "correcta": 3
+  },
+  {
+    "pregunta": "54. Relacione los niveles de alta dirección:",
+    "opciones": [
+      "Desarrollo de programas.",
+      "Ejecución.",
+      "Ejecución y control de la planificación.",
+      "Funciones estratégicas."
+    ],
+    "correcta": 3
+  },
+  {
+    "pregunta": "55. ¿Cual de las siguientes es un principio de diseño organizativo?",
+    "opciones": [
+      "El vertical.",
+      "El horizontal.",
+      "De equilibrio interno.",
+      "Todas las anteriores."
+    ],
+    "correcta": 2
+  },
+  {
+    "pregunta": "56. ¿Qué es un organigrama?",
+    "opciones": [
+      "Una descripción total de la organización",
+      "Un conjunto de elementos iguales",
+      "Es una representación en la cual podemos apreciar que en una empresa no existen posiciones de autoridad sino que existen líderes.",
+      "Define la estructura organizativa de la parte directiva de la empresa."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "57. El modelo lineal...",
+    "opciones": [
+      "Se caracteriza por una existencia de una única línea directa de autoridad que va desde el más alto hasta el más bajo nivel de jerarquía.",
+      "Se caracteriza por la existencia de especialistas.",
+      "Se refuerza mediante staffs, u órganos consultivos, guiados por el principio de especialización.",
+      "Es la que resulta de la agrupación de tareas o puestos de trabajo en unidades u órganos de encuadramiento."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "58. Indica la descripción del organigrama divisional por productos:",
+    "opciones": [
+      "Pone el énfasis en los productos de la empresa.",
+      "Es frecuente en departamentos de marketing.",
+      "Pone el énfasis en las distintas áreas geográficas en las que la empresa actúa.",
+      "Modelo complejo, propio de grandes empresas donde la dirección, como coordinación, es un aspecto básico."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "59. ¿Qué ventaja tiene el modelo matricial?",
+    "opciones": [
+      "Propenso a crear confusión si no se equilibran bien los objetivos y el peso de cada dimensión.",
+      "Crea un clima de autosuperación individual al ser poco flexible.",
+      "Luchar de poder entre directivos.",
+      "Es flexible."
+    ],
+    "correcta": 3
+  },
+  {
+    "pregunta": "60. El establecimiento del tipo de estructura, depende de diversos condicionantes. ¿Cuál de los siguientes es de carácter interno?",
+    "opciones": [
+      "La dimensión de la empresa.",
+      "el deseo de asegurar la disciplina o de conseguir agilidad y flexibilidad en el ambiente.",
+      "La tecnología: o la complejidad de sus procesos.",
+      "la estrategia de la empresa."
+    ],
+    "correcta": 1
+  },
+  {
+    "pregunta": "61. Qué es la empresa?",
+    "opciones": [
+      "Una organización de personas.",
+      "Es la organización que permite obtener beneficios.",
+      "Es el activo de un país.",
+      "Todas las anteriores son correctas."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "62. ¿Por qué esta composto o subsistema das funcións básicas?",
+    "opciones": [
+      "Operaciones.",
+      "Inversión/Financiación.",
+      "Comercial.",
+      "Todas las anteriores son correctas."
+    ],
+    "correcta": 3
+  },
+  {
+    "pregunta": "63. El subsistema de operaciones...",
+    "opciones": [
+      "Es donde los operadores realizan sus tareas.",
+      "Se ocupa de la producción de los bienes y servicios que habrán de satisfacer las necesidades detectadas por la función comercial.",
+      "Determina las metas a corto plazo.",
+      "No es imprescindible para una empresa."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "64. ¿Qué es necesario en la función de producción para conseguir las metas previstas?",
+    "opciones": [
+      "Concreción de los objetivos de largo plazo, nunca de medio ni de corto plazo.",
+      "La planificación no es importante en una empresa, ya que en muchas ocasiones es una perdida de tiempo, ya que se debe actuar de inmediato y no con previa previsión.",
+      "Determinando qué elementos o componentes se han de adquirir o producir y en que fechas, para cumplir con el plan establecido, es decir la programación.",
+      "Saber el número de trabajadores que disponemos y conseguir su máxima implicación."
+    ],
+    "correcta": 2
+  },
+  {
+    "pregunta": "65. ¿Qué denominación puede tener el ciclo corto?",
+    "opciones": [
+      "Ciclo de dinero-clientes-dinero.",
+      "Ciclo de explotación.",
+      "Ciclo de expansión.",
+      "Ciclo de madurez."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "66. Marque la respuesta correcta:",
+    "opciones": [
+      "A raíz de la función de ventas no es posible comparar diferentes productos.",
+      "Si la venta se realiza al contado, la empresa tardara 1 año como mínimo en ingresar dicha cantidad.",
+      "La función de ventas no tiene relación en la comercialización, pero sí que es determinante en el precio final.",
+      "la función de ventas incluye todas las tareas de comercialización de los productos en el mercado."
+    ],
+    "correcta": 3
+  },
+  {
+    "pregunta": "67. ¿Qué es el (PMe)?",
+    "opciones": [
+      "es el en este tiempo que, por término medio, tardan en venderse los productos acabados.",
+      "Es el tiempo que, por término medio, tardan en consumir-se las materias primas.",
+      "es en este tiempo que, por término medio, tardan en cobrarse a los clientes.",
+      "Es el tiempo que, por término medio, tardan en fabricarse en los productos."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "68. Marque la descripción de Período medio de almacenamiento:",
+    "opciones": [
+      "Adquisición de factores de producción.",
+      "Cobro de los clientes.",
+      "Procesos productivos.",
+      "Venta de los productos acabados."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "69. ¿Qué significa PMp= 365/np?",
+    "opciones": [
+      "Número de veces que al año se remueva la deuda mantenida con los proveedores.",
+      "Número de días que en media se tarda en pagar las deudas a los proveedores.",
+      "Son los días que tarda en cobrar la deuda el cliente.",
+      "Son las veces al año que se renueva el crédito a clientes."
+    ],
+    "correcta": 1
+  },
+  {
+    "pregunta": "70. ¿Por qué está compuesto el período de Maduración financiero (PMp)?",
+    "opciones": [
+      "PMc.",
+      "PMr.",
+      "PMI.",
+      "PMi."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "71. Los objetivos a alcanzar por el subsistema de operaciones de una empresa se suelen concretar en los siguientes aspectos:",
+    "opciones": [
+      "El producto y el envase.",
+      "El coste, la entrega, la flexibilidad, la calidad y el servicio a cliente.",
+      "El producto, la calidad y el just in time.",
+      "El producto."
+    ],
+    "correcta": 1
+  },
+  {
+    "pregunta": "72. ¿Se pueden disminuir los costes sin tener que disminuir la calidad del producto?",
+    "opciones": [
+      "No se puede.",
+      "Si aumentamos la mano de obra sí que podremos reducir costes, obteniendo así, la misma o mejor calidad.",
+      "Sí, por ejemplo si reducimos la mano de obra, y si realizamos inversiones que sirvan para mejorar la tecnología de producción empleada y permitan obtener economías de escala o de economías de alcance.",
+      "Es imposible."
+    ],
+    "correcta": 2
+  },
+  {
+    "pregunta": "73. Los costes fijos...",
+    "opciones": [
+      "Son el equivalente monetario de todos los factores consumidos en el proceso de fabricación.",
+      "Son los que no varían con la cantidad de unidades producidas (Q).",
+      "Siguen una función creciente de ésta, CF (Q), que podrá adoptar diferentes formas según el caso concreto.",
+      "CF (Q) = CT + CV (Q)."
+    ],
+    "correcta": 1
+  },
+  {
+    "pregunta": "74. Define el coste unitario.",
+    "opciones": [
+      "Son aquellos que pueden calcularse e imputase a un producto concreto (por ejemplo: la materia prima o la mano de obra).",
+      "Es la variación producida en el CT como consecuencia de aumentar la unidad producida en una unidad.",
+      "Es el coste de unidad de producto, resultado de dividir el coste correspondiente a un cierto volumen de producción por dicho volumen.",
+      "Afectan a varios productos a la vez, y es preciso, por tanto, utilizar algún criterio para su reparto (por ejemplo: el sueldo del Director)."
+    ],
+    "correcta": 2
+  },
+  {
+    "pregunta": "75. ¿Cuáles son los costes históricos?",
+    "opciones": [
+      "Los que se determinan en función del precio de adquisición que se pagó por el producto o servicio consumido.",
+      "Los que se establecen en función de consumos predeterminados a un precio establecido a priori.",
+      "Son los causados por una utilización de las instalaciones por debajo de si capacidad productiva.",
+      "Son provocados por el hecho de tener que producir por encima de la capacidad."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "76. ¿Cuál de los siguientes costes es de infrautilización o subempleo?",
+    "opciones": [
+      "Son los que afectan a varios productos a la vez, y es preciso, por tanto, utilizar algún criterio para su reparto",
+      "Son provocados por el hecho de tener que producir por encima de la capacidad instalada.",
+      "Son los causados por una utilización de las instalaciones por debajo de si capacidad productiva."
+    ],
+    "correcta": 2
+  },
+  {
+    "pregunta": "77. Sabiendo que la productividad está orientada a la medida, su numerador y denominador deben poder ser expresados numéricamente. ¿Qué problemas podemos encontrarnos?",
+    "opciones": [
+      "Imputación o determinación de cómo los distintos factores contribuyen a la obtención del producto.",
+      "Medida o elección del tipo de unidades a utilizar en el cálculo",
+      "Formulación de la relación a emplear, según el objetivo que se busque.",
+      "Todas las respuestas anteriores son correctas."
+    ],
+    "correcta": 3
+  },
+  {
+    "pregunta": "78. ¿Qué factores pueden influir en la productividad?",
+    "opciones": [
+      "Los materiales, la mano de obra y el equipo",
+      "El beneficio",
+      "El tiempo de fabricación.",
+      "Ninguna de las anteriores es correcta."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "79. En los productos defectuosos identificados, marca el que sea un coste tangible.",
+    "opciones": [
+      "Disgusto de clientes por los retrasos",
+      "Coste del material, de la mano de obra y generales (menos los ingresos producidos por la venta de esos residuos)",
+      "Reducción de la autoestima",
+      "Pérdidas en la producción"
+    ],
+    "correcta": 1
+  },
+  {
+    "pregunta": "80. Define la flexibilidad en la maquinaria.",
+    "opciones": [
+      "Vienen determinados por la introducción de nuevas tecnologías de proceso",
+      "El origen de la variabilidad está motivado por las averías, actividades de mantenimiento o preparación de los equipos",
+      "Variedad de operaciones que pueden desempeñar una máquina al pasar de una operación a otra sin incurrir en altos costes o un tiempo excesivo",
+      "Habilidad para operar económicamente con diferentes niveles de output."
+    ],
+    "correcta": 2
+  },
+  {
+    "pregunta": "81. ¿Qué finalidad tiene la función de producción?",
+    "opciones": [
+      "Dar puestos de trabajo.",
+      "La fabricación de los productos o servicios de la empresa.",
+      "Trabajar en equipo.",
+      "No tiene ninguna finalidad."
+    ],
+    "correcta": 1
+  },
+  {
+    "pregunta": "82. ¿Por qué están compostos os Inputs?",
+    "opciones": [
+      "Materiales, Mano de Obra, Capital , Energía, Información, Tecnología.",
+      "Por productos.",
+      "De servicios.",
+      "De materiales muy complejos."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "83. ¿De que forman os outputs?",
+    "opciones": [
+      "De materiales muy complejos.",
+      "Productos y servicios.",
+      "De mano de obra poco cualificada.",
+      "Materiales."
+    ],
+    "correcta": 1
+  },
+  {
+    "pregunta": "84. ¿Qué son los outputs?",
+    "opciones": [
+      "Las entradas de los productos.",
+      "Las entradas del proceso.",
+      "Productos o resultados del proceso.",
+      "La maquinaria."
+    ],
+    "correcta": 2
+  },
+  {
+    "pregunta": "85. ¿Qué son las tareas?",
+    "opciones": [
+      "Son las maquinas de la empresa.",
+      "es cualquier realidad por los trabajadores o máquinas sobre las materias primas.",
+      "Son entendidas en términos económicos como el esfuerzo de los directivos en la creación del nuevo producto.",
+      "Los inputs."
+    ],
+    "correcta": 1
+  },
+  {
+    "pregunta": "86. ¿Qué tipo de flujos podemos encontrarnos?",
+    "opciones": [
+      "Inputs.",
+      "Outputs.",
+      "Organizativos.",
+      "De bienes y de información."
+    ],
+    "correcta": 3
+  },
+  {
+    "pregunta": "87. Defina el flujo de información:",
+    "opciones": [
+      "Es la robótica de una empresa.",
+      "Es tecnología.",
+      "Es un complemento que aparece en el proceso de transformación de un bien o servicio.",
+      "Son todos los sistemas informáticos de la empresa."
+    ],
+    "correcta": 2
+  },
+  {
+    "pregunta": "88. ¿Qué condiciones podemos encontrar en el entorno genérico?",
+    "opciones": [
+      "Las medioambientales.",
+      "Las condiciones factoriales.",
+      "Las administrativas.",
+      "Las condiciones político-legales, económicas, sociales y tecnológicas, que peden influir en los inputs, productos o procesos de transformación."
+    ],
+    "correcta": 3
+  },
+  {
+    "pregunta": "89. ¿Cómo se obtienen los costes Totales?",
+    "opciones": [
+      "CT =CV – CF",
+      "CT=Cu – CF",
+      "Sumando los Costes unitarios (Cu) a los Costes Variables.",
+      "CT= Costes variables + Costes fijos."
+    ],
+    "correcta": 3
+  },
+  {
+    "pregunta": "90. ¿Qué es el apalancamiento operativo?",
+    "opciones": [
+      "Una medida del riesgo económico de la empresa.",
+      "Es cuando la empresa se relaja.",
+      "La empresa se encuentra en una situación crítica.",
+      "Normalmente en esta situación la empresa se encuentra en la etapa de expansión."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "91. Durante la fase de diseño de un bien o servicio...",
+    "opciones": [
+      "Se entra en cómo organizar el proceso de transformación para producirlo.",
+      "Se desarrollan las características funcionales de los productos.",
+      "La empresa se encuentra en situación de declive.",
+      "Los trabajadores deberán aumentar su jornada laboral."
+    ],
+    "correcta": 1
+  },
+  {
+    "pregunta": "92. ¿Por qué se caracteriza la etapa de fluidez?",
+    "opciones": [
+      "por no tener ventaja competitiva de la empresa.",
+      "En el sistema de producción se emplean herramientas y máquinas de tipo específico.",
+      "Beneficios > 0",
+      "Aunque los costes de producción son altos, se puede vender el producto a un precio elevado ya que prácticamente no existirán competidores."
+    ],
+    "correcta": 3
+  },
+  {
+    "pregunta": "93. ¿Qué ocurre en la etapa de transición?",
+    "opciones": [
+      "Aparece la automatización de los procesos y la expansión de los mercados a través de la extensión de la línea de productos.",
+      "El mercado no esta definido.",
+      "se introducen en el mercado las pequeñas empresas.",
+      "la organización tiende a eliminar la burocratización."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "94. ¿Por qué se caracteriza la etapa de carácter específico?",
+    "opciones": [
+      "Las PYMES dominan el mercado con un producto original y innovador.",
+      "Las mejoras en producto y en proceso son muy pronunciadas.",
+      "El proceso de producción empieza a ser eficiente.",
+      "Estas empresas se aprovechan también de su sólida imagen corporativa, resultado de los muchos años de presencia en el mercado."
+    ],
+    "correcta": 3
+  },
+  {
+    "pregunta": "95. Define capacidad:",
+    "opciones": [
+      "El output que puede obtenerse en un período de tiempo, con los recursos disponibles y en condiciones de operación normales.",
+      "Es ignorar el tiempo.",
+      "Las empresas con más recursos económicos tratan de conseguir una elevada capacidad para obtener economías de alcance.",
+      "Todas las anteriores son ciertas."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "96. ¿Es lo mismo la capacidad y la dimensión de una fabrica?",
+    "opciones": [
+      "Si",
+      "La capacidad está relacionada con la cantidad y variedad de productos fabricados, mientras que la dimensión incluye, además de los productos, el número de componentes que se fabrican internamente.",
+      "Es prácticamente lo mismo.",
+      "No es lo mismo ya que la capacidad es el número de componentes que se fabrican."
+    ],
+    "correcta": 1
+  },
+  {
+    "pregunta": "97. ¿Qué persigue la alianza en producción?",
+    "opciones": [
+      "Obtener economías de escala y de alcance.",
+      "Aumentar la mano de obra.",
+      "Obtener economías de enlace.",
+      "Aumentar la productividad y sus costes."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "98. ¿Cuáles son las causas que pueden determinar la necesidad de una nueva localización para una fábrica?",
+    "opciones": [
+      "Lanzamiento de nuevos productos.",
+      "Una insuficiente capacidad productiva para un mercado en expansión.",
+      "Fusiones de empresas.",
+      "Todas las respuestas anteriores son ciertas."
+    ],
+    "correcta": 3
+  },
+  {
+    "pregunta": "99. Ciertas empresas se localizan próximas a los lugares en los que se obtienen sus materias primas o a sus proveedores. ¿Por qué?",
+    "opciones": [
+      "Outputs perecederos.",
+      "Cuando es más fácil o más económico transportar los inputs que los outputs.",
+      "Cuando casi no se genera material de desecho.",
+      "La necesidad de asegurarse el abastecimiento. Es el caso de las firmas que extraen recursos naturales (minas, las explotaciones agrícolas, las pesqueras, las granjas o explotaciones forestales)."
+    ],
+    "correcta": 1
+  },
+  {
+    "pregunta": "100. Marque la afirmación correcta:",
+    "opciones": [
+      "Si la presión fiscal es alta aumenta el atractivo de un lugar.",
+      "Los gobiernos locales intentan que las empresas no estén en sus poblaciones por motivos de seguridad.",
+      "Las condiciones climatológicas de la zona no son importantes.",
+      "La disponibilidad de terrenos y unos costes de construcción razonables son factores adicionales a considerar ya que pueden variar mucho en función del lugar."
+    ],
+    "correcta": 3
+  },
+  {
+    "pregunta": "101. ¿Con qué están relacionadas las decisiones sobre los procesos de transformación?",
+    "opciones": [
+      "la organización de los flujos de trabajo.",
+      "la selección de la combinación problema-solución-resolución más adecuada.",
+      "Se utiliza poco la tecnología.",
+      "Con los trabajadores."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "102. Defina la configuración productiva por proyectos:",
+    "opciones": [
+      "Se obtiene siempre el mismo producto en la misma instalación.",
+      "Se obtiene uno o pocos productos con un largo periodo de fabricación",
+      "Se obtienen productos diferentes en las mismas instalaciones.",
+      "Se obtienen muchos productos."
+    ],
+    "correcta": 1
+  },
+  {
+    "pregunta": "103. ¿Por qué se caracteriza la configuración productiva por proyectos?",
+    "opciones": [
+      "Tiene un coste muy bajo.",
+      "Fácil planificación y controlar.",
+      "Utiliza los trabajadores poco cualificados.",
+      "Disponer de maquinaria de uso general, que se puede utilizar para realizar diferentes tareas"
+    ],
+    "correcta": 3
+  },
+  {
+    "pregunta": "104. La configuración productiva por lotes...",
+    "opciones": [
+      "Tiene un alto coste.",
+      "Utilizar trabajadores cualificados.",
+      "Se caracteriza por fabricar una cantidad pequeña de una gran variedad de productos.",
+      "Se obtiene siempre el mismo producto en la misma instalación."
+    ],
+    "correcta": 2
+  },
+  {
+    "pregunta": "105. ¿Qué son las configuraciones “Job-Shop”?",
+    "opciones": [
+      "Taller de trabajo.",
+      "Trabajo en equipo.",
+      "Justo a tiempo.",
+      "Trabajar por debajo de las previsiones"
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "106. ¿Qué significa configuración en “batch”?",
+    "opciones": [
+      "el proceso de elaboración del producto requiere un número mayor de operaciones.",
+      "Los centros de trabajo han de disponer de maquinaria algo más sofisticada y enfocada a determinados tipos de operaciones.",
+      "El objetivo de este tipo de configuración es concentrar las destrezas y conocimientos de los operarios y aumentar la utilización de los equipos.",
+      "Todas las anteriores son correctas."
+    ],
+    "correcta": 1
+  },
+  {
+    "pregunta": "107. Defina la configuración productiva en línea:",
+    "opciones": [
+      "Se transforma en un flujo continuo de producción cuando se eliminan los tiempos ociosos y de espera de forma que siempre se están ejecutando las mismas operaciones.",
+      "Se trata de fabricar lotes de un gran número de unidades, pero de productos poco diferentes y técnicamente homogéneos, usando para ello las mismas instalaciones.",
+      "Se producen lotes pequeños de una amplia variedad de productos de poca o nula estandarización.",
+      "La especialización de los trabajadores es también mayor realizando cada uno de ellos la misma función, aunque possa consistir en varias operaciones."
+    ],
+    "correcta": 1
+  },
+  {
+    "pregunta": "108. ¿Cuáles son los objetivos básicos de la producción continua?",
+    "opciones": [
+      "Reducir el coste",
+      "Una rápida realización de los trabajos y generación del valor añadido.",
+      "Aumentar el tiempo.",
+      "Fabricar un número determinado de productos."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "109. ¿Qué significan las siglas “JIT” en inglés?",
+    "opciones": [
+      "Justo a tiempo.",
+      "Toyota.",
+      "Satisfacer la oferta del mercado.",
+      "Producir más de lo normal, para tener un nivel de stock suficiente para futuras previsiones."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "110. ¿Qué es la automatización?",
+    "opciones": [
+      "Surge al asumir las máquinas funciones cada vez más elevadas y propias de la acción humana.",
+      "No es importante para una empresa.",
+      "Antes era una técnica utilizada por las empresas, actualmente no, debido a su elevado coste.",
+      "Es lo contrario de los robots."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "111. ¿Qué es la distribución en planta?",
+    "opciones": [
+      "El proceso de determinación de la mejor ordenación de los factores disponibles.",
+      "Tiene relación con el personal de cada empresa.",
+      "La organización de los trabajadores.",
+      "Ninguna de las anteriores es correcta."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "112. Los cambios en el producto...",
+    "opciones": [
+      "Pueden hacer necesarias modificaciones similares a las requeridas por un cambio en la tecnología.",
+      "Se realizarán cuando la empresa esté en expansión.",
+      "La tecnología no tiene ninguna relación con los cambios en el producto.",
+      "No son importantes."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "113. Por qué redistribuiremos una planta productiva?",
+    "opciones": [
+      "Pocos accidentes laborales.",
+      "Cuando la mano de obra se encuentra en un clima positivo.",
+      "Por culpa de recorrer distancias cortas.",
+      "Acumulación excesiva de materiales en proceso."
+    ],
+    "correcta": 3
+  },
+  {
+    "pregunta": "114. ¿Qué objetivo tiene la distribución en planta?",
+    "opciones": [
+      "Optimizar la ordenación de las maquinas, hombres, materiales y servicios auxiliares de manera que el valor creado sea máximo.",
+      "Mejorar la calidad de los trabajadores.",
+      "Mejor imagen.",
+      "La mejora de la calidad."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "115. La distribución en planta por producto, ¿cuál es su flujo de trabajo?",
+    "opciones": [
+      "Flujo variable.",
+      "Todas las unidades siguen la misma secuencia de operaciones.",
+      "Cada ítem puede requerir una secuencia de operaciones propia.",
+      "El personal, la maquinaria y los materiales van al producto cuando se necesitan."
+    ],
+    "correcta": 1
+  },
+  {
+    "pregunta": "116. ¿Cómo es la mano de obra en la distribución en planta por producto?",
+    "opciones": [
+      "Fundamentalmente cualificada, sin necesidad de estrecha supervisión y moderadamente adaptable.",
+      "Alta flexibilidad de la mano de obra.",
+      "La asignación de tareas es variable.",
+      "Capaz de realizar tareas rutinarias y repetitivas a ritmo contante."
+    ],
+    "correcta": 3
+  },
+  {
+    "pregunta": "117. ¿Qué tipo de personal staff existe en la distribución en planta por producto?",
+    "opciones": [
+      "Poco personal.",
+      "Fundamental en la programación y coordinación de actividades.",
+      "Numeroso personal auxiliar en supervisión, control y mantenimiento.",
+      "Necesario en programación de manejo de materiales y control de la producción y los inventarios"
+    ],
+    "correcta": 2
+  },
+  {
+    "pregunta": "118. Señale una característica del manejo de materiales en una distribución en planta por proceso:",
+    "opciones": [
+      "Previsible, sistematizado y, a menudo, automatizado.",
+      "En ocasiones se requieren equipos (de tipo universal) para cargas pesadas.",
+      "Constante.",
+      "Variable, a menudo hay duplicaciones, esperas y retrocesos."
+    ],
+    "correcta": 3
+  },
+  {
+    "pregunta": "119. En la distribución en planta por posición fija, marque una característica de su producto:",
+    "opciones": [
+      "Volumen de producción bajo (con frecuencia una sola unidad).",
+      "Alto volumen de producción.",
+      "Diversificados.",
+      "Tasas de producción variables."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "120. En la distribución en planta por posición fija, marque una característica de su inventario:",
+    "opciones": [
+      "Inventarios variables y frecuentes inmovilizaciones (ciclo de trabajo largo).",
+      "Escaso inventario de productos terminados.",
+      "Ciclo de trabajo corto.",
+      "Alto inventario de productos terminados."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "121. ¿Cuál es la técnica de evaluación y revisión de programas?",
+    "opciones": [
+      "PERT (Program evaluation and review tecnique).",
+      "MRC(Critical path method).",
+      "La robotización empresarial.",
+      "FMI."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "122. La gráfica de Gantt combina dos funciones, ¿cuáles?",
+    "opciones": [
+      "Las tareas y la estrategia.",
+      "Las tareas.",
+      "Planeación y programación.",
+      "La estrategia."
+    ],
+    "correcta": 2
+  },
+  {
+    "pregunta": "123. En el formato de Actividad en el cuadro (AEC)...",
+    "opciones": [
+      "La actividad está representada por una flecha en el diagrama en red y la descripción de la actividad se escribe encima de la flecha.",
+      "Cada actividad del diagrama en red está representada por un cuadro, y la descripción correspondiente se escribe dentro del cuadro.",
+      "Cada actividad está representada por una flecha.",
+      "Las actividades están conectadas por círculos denominados eventos."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "124. ¿Describe las actividades ficticias?",
+    "opciones": [
+      "Tiempo cero y representada por una flecha discontinua en el diagrama de red.",
+      "Se usan sólo en el formato de AEF.",
+      "Son necesarias para para ayudar en la identificación única de actividades y para mostrar ciertas relaciones de precedencias que de lo contrario no se podrían presentar.",
+      "Todas las respuestas anteriores son correctas."
+    ],
+    "correcta": 2
+  },
+  {
+    "pregunta": "125. ¿Tiene alguna ventaja el formato de actividad en el cuadro?",
+    "opciones": [
+      "No tiene ninguna ventaja.",
+      "Su ventaja la podemos ver en el cuadro AFFTC.",
+      "Normalmente no tiene ventajas, todo lo contrario.",
+      "Es que se puede describir la lógica sin la necesidad de utilizar actividades ficticias."
+    ],
+    "correcta": 3
+  },
+  {
+    "pregunta": "126. En un diagrama de red",
+    "opciones": [
+      "las actividades ficticias no tienen asignado un número de evento",
+      "solo las actividades ficticias tienen asignado un número de evento",
+      "cada envento debe tener un número de evento único",
+      "eventos similares pueden tener el mismo número de evento"
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "127. ¿Es cierta la siguiente afirmación? “Algunos proyectos se componen de un grupo de actividades que se han de repetir varias veces”.",
+    "opciones": [
+      "No",
+      "Sí, pero sólo cuando nos encontramos en un diagrama de red en flecha.",
+      "No, pero puede serlo cuando nos encontramos en un diagrama de red en flecha.",
+      "Sí, es cierta."
+    ],
+    "correcta": 3
+  },
+  {
+    "pregunta": "128. Para preparar un diagrama de red se ha de disponer de...",
+    "opciones": [
+      "Una relación causal negativa.",
+      "Una relación de actividades y seguir los principios que gobiernan el diseño del diagrama de red.",
+      "Una organización previa.",
+      "Ninguna de las anteriores es correcta."
+    ],
+    "correcta": 1
+  },
+  {
+    "pregunta": "129. ¿Qué es lo primero que se ha de hacer en la preparación del diagrama de red?",
+    "opciones": [
+      "Seleccionar el formato a utilizar.",
+      "Realizar la actividad en el cuadro.",
+      "Concretar la actividad en la flecha.",
+      "Dibujar las actividades (de la última a la primera actividad)."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "130. ¿Qué nivel de detalle debe tener el diagrama de red de un proyecto (en términos del número de actividades)?",
+    "opciones": [
+      "Las actividades no deben tener una duración estimada mayor que los intervalos de tiempo establecidos para el seguimiento del proyecto.",
+      "Dibujar primero una red a modo de resumen y después ampliarla en un diagrama de red más detallado.",
+      "Una red de resumen es la que contiene un número pequeño de actividades de alto nivel en lugar de un gran número de actividades pormenorizadas.",
+      "Todas las respuestas anteriores son correctas."
+    ],
+    "correcta": 3
+  },
+  {
+    "pregunta": "131. ¿Qué siglas determinan el hecho de empezar una actividad determinada lo más pronto posible?",
+    "opciones": [
+      "ET",
+      "ES, Earliest Start Time.",
+      "PI = Pronto Inicio.",
+      "PMI"
+    ],
+    "correcta": 1
+  },
+  {
+    "pregunta": "132. ¿Qué siglas determinan el tiempo de terminación más temprano?",
+    "opciones": [
+      "TT = Terminación temprana.",
+      "EF, Earliest Finish Time.",
+      "ES, Earliest Start Time.",
+      "TT = Tiempo temprano."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "133. El tiempo de terminación más tardío se determina por las siglas...",
+    "opciones": [
+      "LF",
+      "LS",
+      "LM",
+      "LN"
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "134. ¿Qué es el tiempo de inicio más tardío?",
+    "opciones": [
+      "Es la fecha más tardía en que se puede iniciar una actividad en particular para que todo el proyecto se complete en su fecha de terminación exigida.",
+      "Es lo más tarde que se puede completar una actividad determinada para que todo el proyecto se concluya en la fecha acordada.",
+      "Se calcula sobre la base del momento de terminación establecido para el proyecto y la duración estimada para las actividades sucesivas.",
+      "LF"
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "135. ¿Qué significa el tiempo de terminación más tardío?",
+    "opciones": [
+      "Es la fecha más tardía en que se puede iniciar una actividad en particular para que todo el proyecto se complete en su fecha de terminación exigida.",
+      "LS",
+      "Es lo más tarde que se puede completar una actividad determinada para que todo el proyecto se concluya en la fecha acordada.",
+      "LN"
+    ],
+    "correcta": 2
+  },
+  {
+    "pregunta": "136. El tiempo de terminación más tardío para una actividad determinada...",
+    "opciones": [
+      "Es el mayor tiempo que podemos obtener de inicio.",
+      "Es el menor (el más precoz) de los tiempos de inicio más tardíos de todas las actividades que directamente suceden a dicha actividad.",
+      "Los tiempos de inicio.",
+      "Ninguna de las anteriores es correcta."
+    ],
+    "correcta": 1
+  },
+  {
+    "pregunta": "137. Marque la respuesta correcta:",
+    "opciones": [
+      "Los tiempos de inicio y terminación siempre se indicarán en el propio diagrama de red.",
+      "Los tiempos de inicio y terminación de pueden mostrar en una tabla separada con el detalle del programa",
+      "El diagrama de red es muy utilizado, en las empresas que tienen menos de 50 trabajadores.",
+      "El diagrama de red es poco utilizado para empresas que tienen menos de 50 trabajadores."
+    ],
+    "correcta": 1
+  },
+  {
+    "pregunta": "138. ¿Cuál es la diferencia entre la fecha de inicio más temprana calculada para una actividad y la fecha de terminación requerida?",
+    "opciones": [
+      "Es el diagrama de red.",
+      "Es el diagrama de red (HT).",
+      "Es la holgura total (HT).",
+      "No hay diferencias."
+    ],
+    "correcta": 2
+  },
+  {
+    "pregunta": "139. ¿Qué significa que “la holgura total es positiva”?",
+    "opciones": [
+      "Esto representa la cantidad de tiempo que hay que adelantar las actividades de una ruta en particular con el fin de completar el proyecto en el tiempo de terminación requerido.",
+      "Significa que no es necesario que se apresuren las actividades en la ruta, pero tampoco se pueden retrasar.",
+      "Es el tiempo mínimo que se pueden demorar las tareas.",
+      "Esto representa la cantidad máxima de tiempo que se pueden demorar las actividades de una ruta en particular sin arriesgar que el proyecto se acabe en el momento exigido."
+    ],
+    "correcta": 3
+  },
+  {
+    "pregunta": "140. ¿Qué es la holgura libre?",
+    "opciones": [
+      "Ésta es la cantidad de tiempo que se puede demorar o retrasar una actividad determinada, sin llegar a afectar el tiempo de inicio más temprano de las actividades que inmediatamente la suceden.",
+      "Es el trayecto más largo en el diagrama de red global.",
+      "La holgura libre, para una ruta de actividades determinada es común y compartida entre todas las tareas de esa ruta.",
+      "Es lo más tarde que se puede completar una actividad determinada para que todo el proyecto se concluya en la fecha acordada."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "141. ¿Qué es el producto?",
+    "opciones": [
+      "Es el producto es el mix comercial entregado a los competidores.",
+      "La mitad de los beneficios proporcionados para satisfacer las necesidades de los competidores.",
+      "Es lo que comercializaremos para extraer un beneficio.",
+      "Es todo lo que se pretende que se perciba de él."
+    ],
+    "correcta": 3
+  },
+  {
+    "pregunta": "142. ¿Por qué componentes se pueden dividir los productos?",
+    "opciones": [
+      "El producto deseado, y el producto diminutivo.",
+      "El producto genérico, el producto esperado, y el producto aumentado.",
+      "El producto diferenciado.",
+      "El producto individual."
+    ],
+    "correcta": 1
+  },
+  {
+    "pregunta": "143. Bienes de especialidad:",
+    "opciones": [
+      "Suelen ser bienes caros, ofrecidos por el detallista de manera exclusiva o selectiva y que contribuyen a crear una imagen específica en el consumidor.",
+      "Se busca la comparación.",
+      "El comprador no conoce las características diferenciadoras.",
+      "El comprador dedica tiempo y esfuerzo para buscar lo que mejor se adapta a sus necesidades."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "144. ¿Por qué se caracterizan los servicios?",
+    "opciones": [
+      "Su carácter tangible.",
+      "Primero se producen y luego se consumen.",
+      "Se puede almacenar.",
+      "La variabilidad depende de quien los suministre, cuándo y donde."
+    ],
+    "correcta": 3
+  },
+  {
+    "pregunta": "145. La calidad del producto...",
+    "opciones": [
+      "Es sólo un problema comercial.",
+      "Es la percepción del diseñador de la empresa sobre la viabilidad del producto.",
+      "La función comercial no tiene ninguna relación con la calidad del producto.",
+      "La calidad del producto es la percepción del cliente de la viabilidad del producto en el desempeño de la función para la que ha sido diseñado."
+    ],
+    "correcta": 3
+  },
+  {
+    "pregunta": "146. ¿Para qué sirve el packaging?",
+    "opciones": [
+      "Para ajustar a las normas legais e de protección o produto.",
+      "Servir de instrumento de comunicación y diferenciación.",
+      "Proporcionar información complementaria.",
+      "Todas las anteriores son correctas."
+    ],
+    "correcta": 3
+  },
+  {
+    "pregunta": "147. El envase primario es...",
+    "opciones": [
+      "el que está en contacto con el producto (botella de licor, lata de conserva).",
+      "Refuerza la función de protección.",
+      "La manejabilidad, el transporte y la presentación.",
+      "Agrupamiento de envases (caja de cartón para un frasco de perfume)."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "148. ¿Se han de hacer esfuerzos de manera continua para diferenciar el producto?",
+    "opciones": [
+      "No",
+      "Sí, ya que de este modo estaremos en un mercado altamente competitivo, de estrecho margen, y tendremos una pérdida del control del mercado.",
+      "Sí, ya que de no hacerse así, se acaba con un producto similar a los demás.",
+      "No ya que podemos vender a bajo precio y ganar así cuota de mercado."
+    ],
+    "correcta": 1
+  },
+  {
+    "pregunta": "149. ¿En qué consiste una línea de productos?",
+    "opciones": [
+      "Consiste en mercados separados.",
+      "En un grupo de productos relacionados con una marca comercial común y que se comercializan en los mismos mercados.",
+      "Consiste en mercados muy diferenciados.",
+      "En un grupo de productos relacionados por diferentes marcas (efecto paraguas)."
+    ],
+    "correcta": 1
+  },
+  {
+    "pregunta": "150. ¿Puede pasar que una empresa elimine un producto?",
+    "opciones": [
+      "No.",
+      "Sí, siempre y cuando sus beneficios sean muy elevados.",
+      "Los productos obsoletos o no rentables de una línea de productos son candidatos a ser eliminados de ella.",
+      "Sí, pero sólo cuando su margen de beneficio sea inferior a la inversión inicial."
+    ],
+    "correcta": 2
+  },
+  {
+    "pregunta": "151. ¿Qué etapas tiene un producto?",
+    "opciones": [
+      "Introducción, crecimiento.",
+      "Nacimiento, vida y muerte.",
+      "Desarrollo, madurez y declive.",
+      "Todas las anteriores son correctas."
+    ],
+    "correcta": 3
+  },
+  {
+    "pregunta": "152. Si nos encontramos en una situación en la que nuestras ventas tienen un crecimiento lento, ¿cómo será nuestro beneficio?",
+    "opciones": [
+      "Negativo.",
+      "Máximo.",
+      "Disminuirá.",
+      "Alto"
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "153. El diseño del producto inicial...",
+    "opciones": [
+      "Es muy costoso.",
+      "Tiene poco importancia.",
+      "Presentará pocas variantes o accesorios, con un número limitado de modelos.",
+      "Tendrá muchos modelos distintos."
+    ],
+    "correcta": 2
+  },
+  {
+    "pregunta": "154. La fase de crecimiento...",
+    "opciones": [
+      "Lenta pero creciente evolución de las ventas.",
+      "El producto ha tenido éxito las ventas comienzan a crecer con rapidez, los primeros usuarios transmiten su satisfacción a otros y se extiende la demanda del producto.",
+      "Esta fase se caracteriza por una más lenta entrada de nuevos competidores y una menor incorporación de nuevos clientes.",
+      "Los competidores de menor tamaño, con peores estructuras de costes, son comprados por otros competidores o expulsados del mercado."
+    ],
+    "correcta": 1
+  },
+  {
+    "pregunta": "155. Defina la fase de declive:",
+    "opciones": [
+      "El declive del mercado no siempre es sinónimo de abandono.",
+      "Aparece con un cambio significativo en la situación de competencia debido a la presión de un nuevo producto.",
+      "El precio y la comunicación se acomodarán a la urgencia que se tenga de eliminar los stocks.",
+      "Todas las anteriores son correctas."
+    ],
+    "correcta": 3
+  },
+  {
+    "pregunta": "156. ¿Por qué tienen marca los productos?",
+    "opciones": [
+      "La marca no es importante.",
+      "La marca identifica al producto ante el comprador, le recuerda sus preferencias por los diversos atributos de dicho producto.",
+      "Por tradición",
+      "Para que los compradores sepan que producto quieren."
+    ],
+    "correcta": 1
+  },
+  {
+    "pregunta": "157. ¿Qué significa “marca paraguas”?",
+    "opciones": [
+      "Son distintas marcas.",
+      "Es una estrategia de marca genérica.",
+      "Significa prestigio.",
+      "Es una marca que tiene mucha notoriedad en el mercado."
+    ],
+    "correcta": 1
+  },
+  {
+    "pregunta": "158. Marque la respuesta correcta:",
+    "opciones": [
+      "Lo importante es que un producto tenga una marca en concreto.",
+      "Los productos genéricos, tienen una marca comercial.",
+      "Crear una marca comercial y aplicarla a un producto puede ser un proceso económico y que proporcione un medio eficaz para obtener la identificación de un producto."
+    ],
+    "correcta": 2
+  },
+  {
+    "pregunta": "159. Defina la distribución amplia/consumo masivo.",
+    "opciones": [
+      "la marca es más importante para productos que tienen una distribución amplia y un consumo masivo.",
+      "Dependerá del lugar de compra.",
+      "La marca es más importante para productos que se venden con una estrategia de “tirar” (pull) más que con una estrategia de “empujar” (push).",
+      "Si un producto va a ser respaldado por una fuerte campaña de publicidad, la marca comercial será importante."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "160. ¿Los consumidores considerarán al nuevo producto como consistente en relación a los otros productos ya introducidos?",
+    "opciones": [
+      "Los consumidores no aceptarán la garantía de una marca comercial que se extienda mucho más allá, para cubrir productos muy distintos de los originales.",
+      "Los consumidores deben percibir que los productos quedan en el ámbito de la experiencia que se le supone de la nueva marca, nunca de la original.",
+      "Si",
+      "Si, siempre y cuando la relación calidad y precio sea la misma que antes de introducir los nuevos productos"
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "161. Las decisiones de precios se interrelacionan con otros elementos del mix comercial, ¿cuáles son?",
+    "opciones": [
+      "Precio y producto.",
+      "Precio y promoción.",
+      "Precio y distribución.",
+      "Todas las anteriores son correctas."
+    ],
+    "correcta": 3
+  },
+  {
+    "pregunta": "162. ¿Qué objetivo persigue al descremar el mercado?",
+    "opciones": [
+      "Cuando el precio se establece por debajo del nivel del precio de mercado con el objetivo de ganar cuota.",
+      "Establecer un precio por encima del precio habitual de mercado.",
+      "Esta reducción de precio no desencadena una respuesta de la competencia.",
+      "la demanda es elástica, el resultado debería ser un crecimiento de la cuota de mercado."
+    ],
+    "correcta": 1
+  },
+  {
+    "pregunta": "163. ¿Qué significa “penetrar en el mercado”?",
+    "opciones": [
+      "Este objetivo persigue establecer un precio por encima del precio habitual de mercado",
+      "Cuando el objetivo es mantener una estabilidad de precios se opta por fijar el precio según el precio establecido de mercado.",
+      "Cuando el precio se establece por debajo del nivel del precio de mercado con el objetivo de ganar cuota.",
+      "Es eficaz para productos muy diferenciados y considerados como de muy alta calidad."
+    ],
+    "correcta": 2
+  },
+  {
+    "pregunta": "164. El mercado objetivo y su posicionamiento...",
+    "opciones": [
+      "Un producto de gama alta siempre tendrá.",
+      "Un producto cuya posición es aprovechar la ventaja competitiva de un precio bajo, debe tener un objetivo de precio por debajo del precio de mercado.",
+      "el target group no es importante, lo importante es nuestro posicionamiento en el mercado.",
+      "Todas las anteriores son correctas."
+    ],
+    "correcta": 1
+  },
+  {
+    "pregunta": "165. ¿En qué situación es posible fijar el objetivo de precio por encima del precio de mercado?",
+    "opciones": [
+      "Nunca, ya que es imposible que alguien compré un producto sabiendo que puede encontrarlo más barato.",
+      "Cuando el producto es diferenciado y la curva de la demanda muestra cierta inelasticidad.",
+      "Cuando la curva de la oferta es inelástica y su demanda elástica.",
+      "Cuando la oferta es elástica."
+    ],
+    "correcta": 1
+  },
+  {
+    "pregunta": "166. ¿En qué se pueden agrupar los determinantes del precio?",
+    "opciones": [
+      "Factores de coste y de oferta.",
+      "Factores de oferta.",
+      "Factores de la calidad.",
+      "Factores de la demanda, del coste y del entorno."
+    ],
+    "correcta": 3
+  },
+  {
+    "pregunta": "167. Para fijar los precios, los costes del producto ¿en qué se deben dividir?",
+    "opciones": [
+      "Fijos.",
+      "Totales.",
+      "Variables.",
+      "Todas las respuestas anteriores son correctas."
+    ],
+    "correcta": 2
+  },
+  {
+    "pregunta": "168. En la mayoría de mercados",
+    "opciones": [
+      "hay un único precio al que todos los competidores se adhieren",
+      "existe una banda de precios que oscila habitualmente un 10% a ambos lados",
+      "el precio es determinado por la media entre los costes y el precio del principal competidor",
+      "los precios fluctúan diariamente"
+    ],
+    "correcta": 1
+  },
+  {
+    "pregunta": "169. Habitualmente la elasticidad es...",
+    "opciones": [
+      "Positiva",
+      "Negativa",
+      "Neutra",
+      "Inestable"
+    ],
+    "correcta": 1
+  },
+  {
+    "pregunta": "170. ¿Qué pasos pueden existir en la metodología multidimensional?",
+    "opciones": [
+      "Establecer un precio base.",
+      "Investigar los efectos del cambio de precios.",
+      "Realizar ajustes al precio base.",
+      "Todas las respuestas anteriores son correctas."
+    ],
+    "correcta": 3
+  },
+  {
+    "pregunta": "171. Indique el enunciado correcto:",
+    "opciones": [
+      "A las decisiones relacionadas con la promoción comercial se centran en la asignación del presupuesto de promoción entre elementos que componen el mix promocional.",
+      "Las decisiones tomadas en relación a la promoción comercial también orientan otras decisiones dentro del mismo ámbito.",
+      "la decisión respecto al mix promocional no puede hacerse hasta que se haya establecido el total del presupuesto destinado a la promoción comercial.",
+      "Todas las respuestas anteriores son correctas."
+    ],
+    "correcta": 3
+  },
+  {
+    "pregunta": "172. ¿Cuáles son los principales elementos del mix promocional a los que se deben asignar fondos?",
+    "opciones": [
+      "Las compras.",
+      "La venta personal, publicidad, promoción de ventas y relaciones públicas.",
+      "la publicidad y las compras.",
+      "Las relaciones internacionales."
+    ],
+    "correcta": 1
+  },
+  {
+    "pregunta": "173. ¿Qué es el packaging?",
+    "opciones": [
+      "Es la parte del producto que no se puede ver.",
+      "Es el elemento que forma parte del mix promocional y, a veces, estos gastos son mayores que los destinados a publicidad.",
+      "No es muy utilizado para las empresas españolas.",
+      "Es el paquete del producto, es utilizado en las empresas que cotizan en bolsa."
+    ],
+    "correcta": 1
+  },
+  {
+    "pregunta": "174. Defina “fuerza de ventas”:",
+    "opciones": [
+      "Es una venta poco flexible.",
+      "Hay poca comunicación.",
+      "La venta personal es la más flexible de las formas de comunicación.",
+      "la fuerza de ventas no es importante."
+    ],
+    "correcta": 2
+  },
+  {
+    "pregunta": "175. La publicidad...",
+    "opciones": [
+      "Es totalmente flexible.",
+      "El mensaje se ajusta para atender a las necesidades de los distintos clientes; todos reciben mensajes distintos.",
+      "La publicidad es mucho menos cara por venta personal que por venta cerrada.",
+      "la publicidad es impersonal; no ayuda a desarrollar relaciones personales."
+    ],
+    "correcta": 3
+  },
+  {
+    "pregunta": "176. ¿Qué es la “promoción de ventas”?",
+    "opciones": [
+      "Son programas promocionales a largo y medio plazo.",
+      "Se diseñan para conseguir un objetivo específico de largo plazo.",
+      "Se pueden hacer llegar cupones de descuento a los consumidores para conseguir que prueben por primera vez el producto.",
+      "Son poco utilizadas en la Unión Europea."
+    ],
+    "correcta": 2
+  },
+  {
+    "pregunta": "177. De las siguientes opciones, indique cuál es la correcta:",
+    "opciones": [
+      "Los elementos promocionales de productos similares servirán para determinar nuestro beneficio neto.",
+      "Según sea el mercado objetivo, se llegará mejor a él mediante la venta personal o la publicidad",
+      "a mezcla de los elementos de publicidad podría llegar a disminuir muestra ventaja relativa",
+      "publicidad no es importante, siempre que se realice una venta personal."
+    ],
+    "correcta": 1
+  },
+  {
+    "pregunta": "178. ¿Qué es la naturaleza del producto?",
+    "opciones": [
+      "Cuanto más complejo es el producto desde el punto de vista del comprador, más importante es la venta personal como elemento promocional.",
+      "Las promociones de venta no son importantes para este tipo de productos.",
+      "Son productos en vías de desarrollo.",
+      "Son los productos que no necesitan publicidad, ya que por naturaleza la gente comprara siempre el producto genérico."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "179. Cuando se “empuja” un producto...",
+    "opciones": [
+      "Se intenta ganar el apoyo del canal de distribución ofreciéndole incentivos para que coopere.",
+      "la acción comercial se dirige directamente al consumidor final con la intención de crear demanda para el producto.",
+      "Es realizar ofertas por ventas superiores a un número determinado de productos.",
+      "La empresa está en una situación complicada."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "180. En la fase de introducción...",
+    "opciones": [
+      "La publicidad adquiere un papel más persuasivo, tratando de profundizar en el conocimiento del producto y crear actitudes favorables.",
+      "La publicidad se encarga de descubrir el nuevo producto, las promociones de ventas intenta atraer a potenciales clientes.",
+      "Se puede usar la publicidad para ampliar el mercado del producto y promover nuevos usos.",
+      "La publicidad disminuye, jugando tan sólo un papel de recordatorio, apenas se utiliza las promociones de venta."
+    ],
+    "correcta": 1
+  },
+  {
+    "pregunta": "181. ¿En qué país las empresas invierten más de 140.000 millones de dólares al año en la venta personal?",
+    "opciones": [
+      "Alemania.",
+      "España",
+      "América.",
+      "China."
+    ],
+    "correcta": 2
+  },
+  {
+    "pregunta": "182. ¿Cómo podemos considerar las fuerzas de ventas?",
+    "opciones": [
+      "Un servicio que debe realizar el equipo directivo.",
+      "Elemento dentro de la variable de promoción o comunicación del mix comercial.",
+      "Algo innecesarios para una empresa.",
+      "Ninguna de las respuestas anteriores es correcta."
+    ],
+    "correcta": 1
+  },
+  {
+    "pregunta": "183. La importancia de la venta personal...",
+    "opciones": [
+      "Es siempre la misma.",
+      "Varía en cada caso en función de la naturaleza de la actividad de la empresa.",
+      "Dependerá del carácter de cada vendedor.",
+      "Determinará los costes unitarios."
+    ],
+    "correcta": 1
+  },
+  {
+    "pregunta": "184. ¿Qué habilidades se consideran necesarias en el proceso de venta?",
+    "opciones": [
+      "Hablar mucho y no dejar que el vendedor hable.",
+      "conocer cómo hacer aflorar los problemas y necesidades de los clientes.",
+      "Tener capacidad de realizar operaciones matemáticas con rapidez.",
+      "Ser ordenado."
+    ],
+    "correcta": 1
+  },
+  {
+    "pregunta": "185. ¿Con qué método podemos afrontar la venta personal?",
+    "opciones": [
+      "Venta por pronto pago.",
+      "Venta producto-imagen-producto.",
+      "Estímulo – respuesta frente a la satisfacción de las necesidades."
+    ],
+    "correcta": 2
+  },
+  {
+    "pregunta": "186. ¿Qué es el cierre de la venta?",
+    "opciones": [
+      "Es la parte más sencilla de la venta ya que en esta fase el cliente ya está decidido a realizar la compra.",
+      "No es importante.",
+      "Para algunos vendedores la parte más difícil de la venta es su cierre o pedir la realización del pedido.",
+      "Determinará el coste del producto."
+    ],
+    "correcta": 2
+  },
+  {
+    "pregunta": "187. ¿Qué técnicas pueden ayudar al cierre?",
+    "opciones": [
+      "Ofrecer un incentivo especial para los pedido que se realicen de forma inmediata.",
+      "Sugerir posibles limitaciones respecto a la disponibilidad del producto.",
+      "El precio ofrecido si no se cierra la operación.",
+      "Todas las respuestas anteriores son correctas."
+    ],
+    "correcta": 3
+  },
+  {
+    "pregunta": "188. ¿Es importante la formación del equipo de venta?",
+    "opciones": [
+      "No lo es.",
+      "Sí que es importante, pero no es necesario que lo realicen las empresas ya que supone un coste muy elevado",
+      "Es muy importante, a largo plazo la empresa verá que el esfuerzo que ha realizado para formar a los trabajadores se traduce en una mejora del servicio post venta.",
+      "Es importante, pero la empresa puede prescindir, lo mejor es que haga una buena selección de personal."
+    ],
+    "correcta": 2
+  },
+  {
+    "pregunta": "189. ¿Qué esperan los clientes actuales de los vendedores?",
+    "opciones": [
+      "Que los vendedores tengan un profundo conocimiento del producto para poder aportar ideas que contribuyan a mejorar su negocio.",
+      "Nada.",
+      "Que no les molesten cuando están indecisos.",
+      "Es muy importante que todos los vendedores sepan inglés."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "190. ¿Qué es necesario para que un trabajador sea un buen vendedor?",
+    "opciones": [
+      "Conocer e identificarse con la empresa.",
+      "Conocer los productos.",
+      "Conocer las características de los clientes y de los competidores.",
+      "Todas las respuestas anteriores son correctas."
+    ],
+    "correcta": 3
+  },
+  {
+    "pregunta": "191. ¿Qué significa inversión?",
+    "opciones": [
+      "Es la aplicación de recursos financieros para la creación, renovación, ampliación y/o mejora de la capacidad operativa de la empresa.",
+      "Invertir es sinónimo de pérdidas.",
+      "Para ser un buen inversor, es necesario disponer de más de 100.000.000€.",
+      "Las inversiones reales son las relacionadas con el proceso tecnológico."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "192. Defina “aspectos cualitativos”:",
+    "opciones": [
+      "Permiten hacer cálculos como el coste de adquisición.",
+      "Son las particularidades de los proyectos de inversión que no pueden ser valorados económicamente, pero que es necesario tener en cuenta.",
+      "Permiten hacer cálculos como la producción que se obtiene.",
+      "Permiten hacer cálculos como el coste de funcionamiento."
+    ],
+    "correcta": 1
+  },
+  {
+    "pregunta": "193. Todo proyecto de inversión se caracteriza por constar de cobros y pagos. Indique qué opción define “cobro”:",
+    "opciones": [
+      "Entrada de dinero a consecuencia del proyecto.",
+      "Cualquier movimiento negativo de caja (pagos mayores que cobros).",
+      "Salida de dinero de la empresa asociada al proyecto.",
+      "Se incluye el pago inicial de la adquisición, la instalación, el mantenimiento, etc."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "194. ¿Qué significa la variable n?",
+    "opciones": [
+      "Desembolso inicial.",
+      "Duración.",
+      "Pago correspondiente al periodo t.",
+      "Flujo de caja o movimiento neto de caja correspondiente al periodo t (Ct – Pt)."
+    ],
+    "correcta": 1
+  },
+  {
+    "pregunta": "195. ¿Cual de las siguientes fórmulas utilizamos para encontrar el interés simple?",
+    "opciones": [
+      "Cn = C0 (1+ i)n",
+      "[C1/ (1+k) + C2/ (1+k)² + ... + Cn/ (1+k)n] - [P1/ (1+k) + P2/ (1+k)² + ... + Pn/ (1+k)n]",
+      "Cn = C0 (1 + n*i)",
+      "IS= CT – CV"
+    ],
+    "correcta": 2
+  },
+  {
+    "pregunta": "196. Indique la respuesta correcta:",
+    "opciones": [
+      "Si VAN = 0, sería indiferente realizar o no el proyecto.",
+      "Si VAN < 0, no debería realizarse el proyecto ya que disminuye el patrimonio de la empresa.",
+      "i el VAN > 0: el proyecto de inversión resulta conveniente para la empresa.",
+      "Todas las respuestas anteriores son correctas."
+    ],
+    "correcta": 3
+  },
+  {
+    "pregunta": "197. Indique la respuesta correcta:",
+    "opciones": [
+      "La TIR es siempre negativa.",
+      "Cuanto mayor sea r (TIR) más conveniente será el proyecto.",
+      "r > k en esta situación la TIR será negativa.",
+      "La TIR debe ser negativa."
+    ],
+    "correcta": 1
+  },
+  {
+    "pregunta": "198. Marque la respuesta correcta con respecto a las inversiones no simples:",
+    "opciones": [
+      "En las inversiones no simples, puede haber flujos netos de caja positivos, negativos o nulos a lo largo de toda la vida del proyecto.",
+      "Algunas de las soluciones pueden ser números negativos o imaginarios.",
+      "Podrá no existir ninguna solución positiva y real: cuando el VAN no toca el eje de abscisas, sino que es tangente.",
+      "Todas las anteriores son correctas."
+    ],
+    "correcta": 3
+  },
+  {
+    "pregunta": "199. El VAN...",
+    "opciones": [
+      "Determina el rendimiento neto de un proyecto en términos absolutos.",
+      "Determina el rendimiento bruto de un proyecto en términos porcentuales.",
+      "Es la tasa de rendimiento propia del proyecto.",
+      "Una vez calculada hay que recurrir a la subjetividad para poder compararla con algún estándar aceptable."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "200. La TIR...",
+    "opciones": [
+      "Es más subjetivo ya que hay que considerar a priori el coste del capital que se usará para la actualización de flujos.",
+      "Es independiente del hecho de que el inversor recurra a deuda para financiar el proyecto o no.",
+      "Determina el rendimiento neto de un proyecto en términos absolutos.",
+      "Determina el rendimiento bruto de un proyecto en términos porcentuales."
+    ],
+    "correcta": 3
+  },
+  {
+    "pregunta": "201. ¿Qué son las fuentes de financiación externas?",
+    "opciones": [
+      "Aquellas que la empresa solicita a terceros para poder desarrollar su actividad.",
+      "Cuando la empresa pide dinero a los trabajadores.",
+      "Se realizan siempre con una ampliación de capital.",
+      "Cuando los trabajadores invierten su dinero en la misma empresa que trabajan."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "202. ¿Qué son las aportaciones de los socios directamente?",
+    "opciones": [
+      "Por medio de la autofinanciación.",
+      "Se entiende por autofinanciación la capitalización que se produce en la empresa por su propia actividad.",
+      "Se realizan a través de emisiones o ampliaciones de capital.",
+      "La autofinanciación se considera un tipo de financiación “interna”."
+    ],
+    "correcta": 2
+  },
+  {
+    "pregunta": "203. ¿Qué enunciado es correcto repecto de una S.A.?",
+    "opciones": [
+      "Lo divide en participaciones.",
+      "S.A. = S.L.",
+      "Divide su capital en partes alícuotas denominadas acciones",
+      "El que forma parte de la S.A. tiene participaciones de la empresa en cuestión."
+    ],
+    "correcta": 2
+  },
+  {
+    "pregunta": "204. ¿Qué derecho confieren las acciones ordinarias?",
+    "opciones": [
+      "Derecho a participar en el reparto de beneficios o en la liquidación del patrimonio.",
+      "Derecho a suscripción preferente de acciones nuevas u obligaciones convertibles.",
+      "Derecho a asistir y votar en la junta general de accionistas.",
+      "Todas las respuestas anteriores son correctas."
+    ],
+    "correcta": 3
+  },
+  {
+    "pregunta": "205. Define las acciones sin voto:",
+    "opciones": [
+      "Son aquellas que otorgan a sus titulares algún tipo de privilegio adicional frente a las acciones ordinarias.",
+      "Si nos encontramos en una situación de quiebra, los accionistas privilegiados se sitúan detrás de los acreedores.",
+      "Sirve para internacionalizar la empresa.",
+      "Dan derecho a un dividendo mínimo, que debe estar contemplado en los estatutos y que no puede ser inferior al 5% del capital desembolsado por cada acción sin voto."
+    ],
+    "correcta": 3
+  },
+  {
+    "pregunta": "206. Marque la definición correcta de la bolsa:",
+    "opciones": [
+      "Es un mercado organizado que centraliza la oferta demanda de los valores admitidos de cotización.",
+      "En el mercado de valores donde sólo se negocian acciones.",
+      "Trata de un mercado primario y no oficial.",
+      "Todas las respuestas anteriores son correctas."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "207. ¿Qué son los índices no oficiales?",
+    "opciones": [
+      "Son todos aquellos índices que no están publicados por el Banco de España en el BOE como oficiales.",
+      "Los que están publicados en el BOE.",
+      "Son aquellos índices que son susceptibles de influenciarse por la entidad financiera.",
+      "Son los que dependen exclusivamente de la propia entidad financiera."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "208. ¿Qué significan las siglas TAE?",
+    "opciones": [
+      "Tasa de retorno de la inversión.",
+      "Tasa de actividad económica.",
+      "Tasa anual equivalente.",
+      "Tasa actual equivalente."
+    ],
+    "correcta": 2
+  },
+  {
+    "pregunta": "209. ¿Qué es un préstamo bancario?",
+    "opciones": [
+      "Es un contrato por el cual la entidad financiera (prestamista) pone a disposición de su cliente (prestatario) una cantidad de dinero, comprometiéndose este último a devolverlo según las condiciones de coste y plazo acordadas.",
+      "Es cuando una persona a título personal (prestamista) deja una cantidad de dinero a una tercera persona (prestatario).",
+      "En el préstamo bancario a diferencia de otros préstamos no existen intereses ni comisiones.",
+      "La entidad financiera (prestatario), deja a su cliente (prestamista) una cantidad determinada de dinero."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "210. ¿Qué tipo de ventaja puede ofrecer el renting para el arrendatario?",
+    "opciones": [
+      "Afecta los ratios de solvencia de la empresa.",
+      "Se trata de un “producto abierto”.",
+      "No permite una mayor flexibilidad para adaptarse a la evolución tecnológica.",
+      "La cuota pagada es un gasto fiscalmente deducible en su totalidad."
+    ],
+    "correcta": 3
+  },
+  {
+    "pregunta": "211. ¿Qué es el interés efectivo?",
+    "opciones": [
+      "Es el beneficio neto de la empresa.",
+      "Es el activo de la empresa.",
+      "Devuelve la tasa efectiva del interés anual, si se conocen la tasa de interés anual nominal y el número de periodos de interés compuesto por año.",
+      "Determinara el pasivo de la empresa."
+    ],
+    "correcta": 2
+  },
+  {
+    "pregunta": "212. Marque la respuesta correcta:",
+    "opciones": [
+      "El argumento núm_per_trimestre se trunca a entero.",
+      "Si uno de los argumentos no es numérico, INT. NOMINATIVO devuelve el valor de error #¡VALOR!",
+      "Si el argumento int_nominal ≤1000 o o si el argumento núm_per_año < 1, INT. NOMINAL devuelve el valor de error #¡NUM!",
+      "Si el argumento int_nominal ≤ 0 o si el argumento núm_per_año < 1, INT. EFECTIVO devuelve el valor de error #¡NUM!"
+    ],
+    "correcta": 3
+  },
+  {
+    "pregunta": "213. ¿Qué significa V.A.?",
+    "opciones": [
+      "Valor actual.",
+      "Velocidad actual.",
+      "Valor del activo.",
+      "Velocidad del activo."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "214. Defina V.A.:",
+    "opciones": [
+      "Es lo que determina nuestra posición empresarial.",
+      "Indicador de la situación porcentual en términos económicos.",
+      "Es el valor que tiene actualmente la suma de una serie de pagos que se efectuarán en el futuro.",
+      "Es la velocidad actual."
+    ],
+    "correcta": 2
+  },
+  {
+    "pregunta": "215. ¿Qué es la tasa?",
+    "opciones": [
+      "El porcentaje de la producción.",
+      "Es la tasa de interés por período.",
+      "Es el número total de períodos de pago en una anualidad.",
+      "Es el pago efectuado en cada período, que no puede variar durante la anualidad."
+    ],
+    "correcta": 1
+  },
+  {
+    "pregunta": "216. ¿Qué es el pago?",
+    "opciones": [
+      "el momento que se efectúa el intercambio entre proveedores y clientes.",
+      "Es el ingreso.",
+      "Es el pago efectuado en cada período; debe permanecer constante durante la vida de la anualidad.",
+      "Es la tasa."
+    ],
+    "correcta": 2
+  },
+  {
+    "pregunta": "217. ¿Qué significa VF?",
+    "opciones": [
+      "Valor funcional.",
+      "Es el pago efectuado en cada período; debe permanecer constante durante la vida de la anualidad.",
+      "Es el valor futuro o un saldo en efectivo que desea lograr después de efectuar el último pago.",
+      "Es la tasa de interés por período."
+    ],
+    "correcta": 2
+  },
+  {
+    "pregunta": "218. ¿Qué es el tipo?",
+    "opciones": [
+      "es el número 0 ó 1 e indica el vencimiento de los pagos.",
+      "Es el tipo de interés del préstamo.",
+      "Es el número total de pagos del préstamo.",
+      "Es el valor futuro o un saldo en efectivo que desea lograr después de efectuar el último pago."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "219. ¿Cual es el significado de VNA en excel?",
+    "opciones": [
+      "Valoración Neutral Actual",
+      "Valoración Neta Anticipada",
+      "Valor Natural Acumulado",
+      "Valor Actual Neto"
+    ],
+    "correcta": 3
+  },
+  {
+    "pregunta": "220. El TIR...",
+    "opciones": [
+      "Sus flujos de caja son siempre constantes.",
+      "Los flujos de caja no deben ocurrir en intervalos regulares.",
+      "Devuelve la tasa interna de retorno de los flujos de caja representados por los números del argumento valores."
+    ],
+    "correcta": 2
+  },
+  {
+    "pregunta": "221. ¿Qué objetivo tiene el canal de distribución?",
+    "opciones": [
+      "Poner el producto a disposición del consumidor final o del comprador industrial, en la cantidad demandada, en el momento que lo necesite y en el lugar donde desee adquirirlo.",
+      "Vender el producto por debajo del precio de la competencia.",
+      "Ofrecer un servicio post-venta.",
+      "Determinar el público a que la empresa debe dirigirse."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "222. ¿Qué funciones realizan los intermediarios que forman parte del canal de distribución?",
+    "opciones": [
+      "Creación de surtido.",
+      "Prestación de servicios y desarrollo de actividades comerciales.",
+      "Movimiento físico del producto.",
+      "Todas las respuestas anteriores son correctas."
+    ],
+    "correcta": 3
+  },
+  {
+    "pregunta": "223. ¿Qué sabes de los minoristas o detallistas?",
+    "opciones": [
+      "Se suelen especializar en determinados productos.",
+      "Son negocios independientes que operan con una marca concreta de producto.",
+      "Operan puntos de venta que están en contacto directo con el consumidor. Pueden clasificarse según el tipo de productos que venden.",
+      "Almacenan diversos productos de distintos fabricantes."
+    ],
+    "correcta": 2
+  },
+  {
+    "pregunta": "224. ¿Qué son los mayoristas?",
+    "opciones": [
+      "Los líderes del mercado.",
+      "Los trabajadores que transportan el producto final.",
+      "Son los que almacenan diversos productos de distintos fabricantes. Su función es la de vender a los minoristas.",
+      "Son negocios independientes que operan con una marca concreta de producto."
+    ],
+    "correcta": 2
+  },
+  {
+    "pregunta": "225. ¿Qué es una franquicia?",
+    "opciones": [
+      "Es un negocio independiente que opera con una marca concreta de producto (habitualmente un servicio) a cambio del pago se una licencia de un porcentaje de las ventas.",
+      "Muchas empresas juntas con un mismo objetivo.",
+      "Es cuando una empresa tiene una marca paraguas.",
+      "Es una situación que se da cuando las empresas tienen perdidas."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "226. ¿Qué son los agentes?",
+    "opciones": [
+      "Los agentes son las personas que poseen mas de un 5% de las acciones de la empresa.",
+      "Los agentes venden productos de los fabricantes (o servicios) a cambio de una comisión (porcentaje de los ingresos por ventas).",
+      "Es la competencia de la empresa.",
+      "Los agentes compran productos de los proveedores."
+    ],
+    "correcta": 1
+  },
+  {
+    "pregunta": "227. ¿Qué es el “marketing directo”?",
+    "opciones": [
+      "Es vender por debajo del precio de coste.",
+      "Es vender en tiempo real.",
+      "Cuando un fabricante vende un producto directamente al cliente final, sin intermediarios, se habla de marketing directo.",
+      "Vender con la ayuda de dos intermediarios."
+    ],
+    "correcta": 2
+  },
+  {
+    "pregunta": "228. Si un productor de productos de consumo, utilizando su propia fuerza de venta, lleva su producto al punto de venta, sin la intervención de intermediarios, ¿qué tipo de distribución emplea?",
+    "opciones": [
+      "Marketing directo.",
+      "Distribución mixta directa.",
+      "Distribución directa.",
+      "Distribución indirecta."
+    ],
+    "correcta": 2
+  },
+  {
+    "pregunta": "229. ¿Es importante la elección entre una distribución directa o indirecta?",
+    "opciones": [
+      "Es mejor utilizar siempre la distribución indirecta.",
+      "Es clave en el diseño del canal de distribución y es un prototipo para las decisiones respecto al número de niveles.",
+      "Es mejor utilizar siempre la distribución directa.",
+      "No es importante."
+    ],
+    "correcta": 1
+  },
+  {
+    "pregunta": "230. ¿Cuándo será mejor utilizar una distribución directa?",
+    "opciones": [
+      "Cuando los clientes están próximos geográficamente.",
+      "Es mejor utilizar siempre la distribución indirecta.",
+      "Siempre que los clientes estén muy dispersos.",
+      "Para los productos estandarizados, no tecnificados, susceptibles de ser almacenados."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "231. ¿Qué determina la decisión sobre de la intensidad de la distribución de un producto?",
+    "opciones": [
+      "La cantidad que debemos producir.",
+      "El número de intermediarios que se utilizarán en cada nivel de canal de distribución.",
+      "La cantidad que debemos vender.",
+      "Determina el precio del producto final."
+    ],
+    "correcta": 1
+  },
+  {
+    "pregunta": "232. Qué significa la distribución intensiva?",
+    "opciones": [
+      "Significa que el producto puede venderse en muchos puntos de venta del mercado para adquirir la máxima exposición al consumidor.",
+      "Esta distribución puede realizarse tanto para el nivel del mayorista como del detallista.",
+      "Significa que, en un determinado mercado, el producto sólo se encontrará en un único punto de venta.",
+      "Este tipo de distribución se corresponde con una mínima exposición del producto al mercado."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "233. Indique la descripción correcta acerca de la “distribución selectiva”:",
+    "opciones": [
+      "Significa que se trata de hacer llegar el producto a todos los establecimientos que se correspondan con el tipo de tienda que se ha definido para el canal de distribución.",
+      "Esta distribución puede realizarse tanto para el nivel del mayorista como del detallista.",
+      "Significa que en cada área geográfica del producto se vende en un número limitado de mayoristas o detallistas que cumplen los requisitos del plan de comercialización.",
+      "Este tipo de distribución se corresponde con una mínima exposición del producto al mercado."
+    ],
+    "correcta": 2
+  },
+  {
+    "pregunta": "234. Indique la definición correcta acerca del “diseño del producto”:",
+    "opciones": [
+      "Cuanto mayor sea la necesidad de dar servicio al cliente, más probable es que el fabricante ofrezca una distribución selectiva/exclusiva.",
+      "La empresa desea ejercer su influencia sobre el precio de venta y evitar que se ofrezcan descuentos en la venta del producto.",
+      "La elección de adoptar una distribución intensiva requiere disponer de una cobertura promocional en muchos puntos de venta.",
+      "Cuanto más caro y complejo es el diseño de un producto, más probable es que sea necesaria una distribución selectiva/exclusiva."
+    ],
+    "correcta": 3
+  },
+  {
+    "pregunta": "235. Selección de mayorista...",
+    "opciones": [
+      "La decisión de intensidad de la distribución puede crear conflicto con las decisiones relativas a la selección de mayoristas.",
+      "Una distribución intensiva no suele ser consistente con una directa.",
+      "Es incluso más acusado si se tiene en cuenta su cada vez mayor poder.",
+      "Hace referencia a los mecanismos que se utilizan para repartir la responsabilidad de la relación de las diversas tareas comerciales por parte del canal."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "236. ¿Cuál es la frecuencia de compra?",
+    "opciones": [
+      "Si la compra de un producto se realiza con frecuencia, la distribución habría de ser más intensiva.",
+      "Dependerá del poder adquisitivo de cada consumidor.",
+      "La frecuencia es nula.",
+      "La frecuencia de compra será mucho más pronunciada a principios de mes, ya que es cuando la gente tiene más poder adquisitivo."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "237. ¿Qué tipo de necesidades puede tener el distribuidor?",
+    "opciones": [
+      "En la mayoría de los casos los distribuidores prefieren una distribución selectiva o exclusiva debido a que ambas limitan la competencia a la que deberán hacer frente.",
+      "No tienen necesidades los distribuidores.",
+      "Necesidad de tener un día a la semana fiesta.",
+      "Prefieren una distribución total, es decir, distribuidores existentes."
+    ],
+    "correcta": 0
+  },
+  {
+    "pregunta": "238. indique la respuesta correcta: “Los sistemas administrados...”",
+    "opciones": [
+      "Este tipo de sistemas es el más parecido al canal convencional.",
+      "Es un sistema más formalizado que el de tipo “administrado”.",
+      "Probablemente es el sistema vertical de comercialización que se está extendiendo con más rapidez en los últimos tiempos.",
+      "Utiliza la fórmula de contratos para asegurar el compromiso en la ejecución del programa comercial."
+    ],
+    "correcta": 2
+  },
+  {
+    "pregunta": "239. Señale la ventaja que pueden tener los sistemas verticales de comercialización:",
+    "opciones": [
+      "Control comercial.",
+      "Economías de distribución.",
+      "Incertidumbres del entorno.",
+      "Todas las anteriores son correctas."
+    ],
+    "correcta": 3
+  },
+  {
+    "pregunta": "240. ¿Qué desventaja pueden suponer los sistemas verticales de comercialización?",
+    "opciones": [
+      "Incertidumbres del entorno.",
+      "Falta de incentivo.",
+      "Control comercial.",
+      "Economías de distribución."
+    ],
+    "correcta": 1
+  }
+]
